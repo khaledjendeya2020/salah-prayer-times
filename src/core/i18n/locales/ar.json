@@ -1,0 +1,21 @@
+{
+  "home": {
+    "title":       "مواقيت الصلاة",
+    "nextPrayer":  "الصلاة القادمة",
+    "remaining":   "المتبقي: {{time}}",
+    "hijriDate":   "{{day}} {{month}} {{year}} هـ"
+  },
+  "prayers": {
+    "Fajr":    "الفجر",  "Dhuhr":   "الظهر",
+    "Asr":     "العصر",  "Maghrib": "المغرب",
+    "Isha":    "العشاء", "Sunrise": "الشروق"
+  },
+  "settings": {
+    "title":    "الإعدادات",
+    "theme":    "المظهر",
+    "language": "اللغة",
+    "method":   "طريقة الحساب",
+    "madhab":   "المذهب (العصر)",
+    "notifications": "الإشعارات"
+  }
+}

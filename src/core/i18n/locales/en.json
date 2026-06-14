@@ -1,0 +1,21 @@
+{
+  "home": {
+    "title":       "Prayer Times",
+    "nextPrayer":  "Next Prayer",
+    "remaining":   "Remaining: {{time}}",
+    "hijriDate":   "{{day}} {{month}} {{year}} AH"
+  },
+  "prayers": {
+    "Fajr":    "Fajr",    "Dhuhr":   "Dhuhr",
+    "Asr":     "Asr",     "Maghrib": "Maghrib",
+    "Isha":    "Isha",    "Sunrise": "Sunrise"
+  },
+  "settings": {
+    "title":    "Settings",
+    "theme":    "Theme",
+    "language": "Language",
+    "method":   "Calculation Method",
+    "madhab":   "Madhab (Asr)",
+    "notifications": "Notifications"
+  }
+}
